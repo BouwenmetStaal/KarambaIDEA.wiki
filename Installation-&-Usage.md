@@ -32,6 +32,6 @@ First time debug:
 
 * Uncheck the Memory load *.GHA assemblies using COFF byte arrays checkbox.
 
-* Click the Add Folder button and add your bin output folder of your project to Grasshopper’s search path. NOTE: You only need to do this step once during the development of your component, unless you move it elsewhere.
+* Click the Add Folder button and add your bin output folder of your project to Grasshopper’s search path. NOTE: You only need to do this step once, unless you move the KarambaIDEA folder elsewhere.
 
 * Run the Grasshopper command to start Grasshopper. If you don’t blink, you might see Grasshopper say it is loading ```KarambaIDEA``` in the status bar of the splash screen.
