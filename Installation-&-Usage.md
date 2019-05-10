@@ -22,10 +22,11 @@ References (to update)
 This repository contains two folders: KarambaIDEA and Tester.
 
 The Tester folder, can be used to test the link between IDEA Statica Connection and raw data.
-The KarambaIDEA folder, is the folder that builts the plug-in. When building this folder, Rhino 6 will start. Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
+The KarambaIDEA folder, is the folder that builts the plug-in. When building this folder, Rhino 6 will start. 
+*Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
 ![](https://developer.rhino3d.com/images/your-first-component-windows-05.png)
-The plug-in can only be found if
-GrasshopperDeveloperSettings
+*Uncheck the Memory load *.GHA assemblies using COFF byte arrays checkbox.
+*Click the Add Folder button and add your bin output folder of your project to Grasshopper’s search path. NOTE: You only need to do this step once during the development of your component, unless you move it elsewhere.
 
 https://developer.rhino3d.com/guides/grasshopper/your-first-component-windows/
 
