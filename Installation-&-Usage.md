@@ -2,8 +2,8 @@
 The source-code of KarambaIDEA can be opened in Visual Studio. The following software packages are needed in order to run. KarambaIDEA makes use of DLL-files. Therefore, IDEA Statica Connection and Rhino 6 should be installed in the folder specified below.
 
 Needed software:
-* IDEA Statica Connection version 9.1    _ (installed in folder C:\Program Files\IDEAStatiCa\StatiCa9)_
-* Rhino 6                               _  (installed in folder C:\Program Files\Rhino 6)_
+* IDEA Statica Connection version 9.1    _(installed in folder C:\Program Files\IDEAStatiCa\StatiCa9)_
+* Rhino 6                            _ (installed in folder C:\Program Files\Rhino 6)_
 * Karamba3D
 * .NET Framework 4.7 (to built solution)
   
@@ -11,8 +11,8 @@ Needed software:
 In most cases the following references are not being found, when opening the project folder for the first time. Update the following references.
 
 References (to update):
-* GH_IO                              path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\GH_IO.dll
-* Grasshopper                        path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\Grasshopper.dll
+* GH_IO                              _path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\GH_IO.dll_
+* Grasshopper                        __path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\Grasshopper.dll__
 * RhinoCommon                        path C:\Program Files\Rhino 6\System\RhinoCommon.dll
 * IdeaStatiCa.ConnectionBasicTypes   path C:\Program Files\IDEAStatiCa\StatiCa9\IdeaStatiCa.ConnectionBasicTypes.dll
 
