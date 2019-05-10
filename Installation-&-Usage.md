@@ -1,5 +1,5 @@
 ## Installation
-The source-code of KarambaIDEA can be opened in Visual Studio. The following software packages are needed in order to run. KarambaIDEA makes use of DLL-files. Therefore IDEA Statica Connection and Rhino 6 should be installed in the folder specified below.
+The source-code of KarambaIDEA can be opened in Visual Studio. The following software packages are needed in order to run. KarambaIDEA makes use of DLL-files. Therefore, IDEA Statica Connection and Rhino 6 should be installed in the folder specified below.
 
 Needed software:
 * IDEA Statica Connection version 9.1    _ (installed in folder C:\Program Files\IDEAStatiCa\StatiCa9)_
@@ -11,10 +11,10 @@ Needed software:
 In most cases the following references are not being found, when opening the project folder for the first time. Update the following references.
 
 References (to update):
-*GH_IO                              path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\GH_IO.dll
-*Grasshopper                        path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\Grasshopper.dll
-*RhinoCommon                        path C:\Program Files\Rhino 6\System\RhinoCommon.dll
-*IdeaStatiCa.ConnectionBasicTypes   path C:\Program Files\IDEAStatiCa\StatiCa9\IdeaStatiCa.ConnectionBasicTypes.dll
+* GH_IO                              path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\GH_IO.dll
+* Grasshopper                        path C:\Program Files\Rhino 6\Plug-ins\Grasshopper\Grasshopper.dll
+* RhinoCommon                        path C:\Program Files\Rhino 6\System\RhinoCommon.dll
+* IdeaStatiCa.ConnectionBasicTypes   path C:\Program Files\IDEAStatiCa\StatiCa9\IdeaStatiCa.ConnectionBasicTypes.dll
 
 
 ## Usage
@@ -25,16 +25,12 @@ The Tester folder, can be used to test the link between IDEA Statica Connection 
 The KarambaIDEA folder, is the folder that builts the plug-in. When building this folder, Rhino 6 will start. 
 
 First time debug:
-*Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
+* Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
 
 ![](https://developer.rhino3d.com/images/your-first-component-windows-05.png)
 
-*Uncheck the Memory load *.GHA assemblies using COFF byte arrays checkbox.
+* Uncheck the Memory load *.GHA assemblies using COFF byte arrays checkbox.
 
-*Click the Add Folder button and add your bin output folder of your project to Grasshopper’s search path. NOTE: You only need to do this step once during the development of your component, unless you move it elsewhere.
+* Click the Add Folder button and add your bin output folder of your project to Grasshopper’s search path. NOTE: You only need to do this step once during the development of your component, unless you move it elsewhere.
 
-https://developer.rhino3d.com/guides/grasshopper/your-first-component-windows/
-
-```c#
-TODO: include usage explaination/ link to tutorial videos
-```
+* Run the Grasshopper command to start Grasshopper. If you don’t blink, you might see Grasshopper say it is loading ```KarambaIDEA``` in the status bar of the splash screen.
