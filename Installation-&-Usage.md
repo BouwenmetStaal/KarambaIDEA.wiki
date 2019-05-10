@@ -1,5 +1,5 @@
 ## Installation
-The source-code can be opened in Visual Studio. The following software packages are needed in order to run. KarambaIDEA makes use of DLL-files. Therefore IDEA Statica Connection and Rhino 6 should be installed in the folder specified below.
+The source-code of KarambaIDEA can be opened in Visual Studio. The following software packages are needed in order to run. KarambaIDEA makes use of DLL-files. Therefore IDEA Statica Connection and Rhino 6 should be installed in the folder specified below.
 
 Needed software:
 * IDEA Statica Connection version 9.1    _ (installed in folder C:\Program Files\IDEAStatiCa\StatiCa9)_
@@ -22,8 +22,8 @@ References (to update)
 This repository contains two folders: KarambaIDEA and Tester.
 
 The Tester folder, can be used to test the link between IDEA Statica Connection and raw data.
-The KarambaIDEA folder, is the folder that builts the plug-in. When building this folder, Rhino 6 will start.
-
+The KarambaIDEA folder, is the folder that builts the plug-in. When building this folder, Rhino 6 will start. Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
+![](https://developer.rhino3d.com/images/your-first-component-windows-05.png)
 The plug-in can only be found if
 GrasshopperDeveloperSettings
 
@@ -32,4 +32,3 @@ https://developer.rhino3d.com/guides/grasshopper/your-first-component-windows/
 ```c#
 TODO: include usage explaination/ link to tutorial videos
 ```
-![](https://developer.rhino3d.com/images/your-first-component-windows-05.png)
