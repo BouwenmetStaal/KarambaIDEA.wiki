@@ -35,4 +35,4 @@ First time debug:
 * Click the Add Folder button and add your bin output folder of your project to Grasshopper’s search path. NOTE: You only need to do this step once, unless you move the KarambaIDEA folder elsewhere.
 
 * Run the Grasshopper command to start Grasshopper. If you don’t blink, you might see Grasshopper say it is loading ```KarambaIDEA``` in the status bar of the splash screen.
-* Open one of the examples file provided on [food4rhino](https://www.food4rhino.com/app/karambaidea).
+* Open one of the examples files provided on [food4rhino](https://www.food4rhino.com/app/karambaidea).
