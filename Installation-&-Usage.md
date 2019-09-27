@@ -5,7 +5,7 @@ Needed software:
 * IDEA Statica Connection version 10.0    ****(installed in folder C:\Program Files\IDEAStatiCa\StatiCa10)****
 * Rhino 6                            **(installed in folder C:\Program Files\Rhino 6)**
 * Karamba3D version 1.3.2
-* .NET Framework 4.7 **(to built solution)**
+* .NET Framework 4.8 **(to built solution)**
   
 
 In most cases the following references are not being found, when opening the project folder for the first time. Update the following references.
