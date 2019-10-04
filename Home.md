@@ -1,4 +1,4 @@
-Welcome to the KarambaIDEAtest wiki!
+Welcome to the KarambaIDEA wiki!
 
 Information about the code and its use will be posted here.
 
