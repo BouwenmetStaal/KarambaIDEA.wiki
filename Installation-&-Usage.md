@@ -28,8 +28,7 @@ This repository contains two folders: KarambaIDEA and Tester:
 First time debug:
 * Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
 
-![](https://ibb.co/hMk8ttP)
-![](https://ibb.co/hMk8ttP)
+![](https://github.com/BouwenmetStaal/KarambaIDEA/blob/master/0_Documentation/GrasshopperDeveloperSettings.png)
 
 * Uncheck the Memory load *.GHA assemblies using COFF byte arrays checkbox.
 
