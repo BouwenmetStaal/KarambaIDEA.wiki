@@ -2,9 +2,9 @@
 The source-code of KarambaIDEA can be opened in Visual Studio. The following software packages are needed in order to run. KarambaIDEA makes use of DLL-files. Therefore, IDEA Statica Connection and Rhino 6 should be installed in the folder specified below.
 
 Needed software:
-* IDEA Statica Connection version 10.0    ****(installed in folder C:\Program Files\IDEAStatiCa\StatiCa10)****
-* Rhino 6                            **(installed in folder C:\Program Files\Rhino 6)**
-* Karamba3D version 1.3.2
+* IDEA Statica Connection version 20.1    ****(installed in folder C:\Program Files\IDEA StatiCa\StatiCa 20.1)****
+* Rhino 7                            **(installed in folder C:\Program Files\Rhino 7)**
+* Karamba3D version 1.3.3
 * .NET Framework 4.8 **(to built solution)**
   
 
