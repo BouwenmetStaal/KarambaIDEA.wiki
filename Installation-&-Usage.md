@@ -29,7 +29,7 @@ First time debug:
 * Since this is the first time you are debugging KarambaIDEA, you need to tell Grasshopper where to look. In the Rhino command prompt, run the ```GrasshopperDeveloperSettings``` command… 
 
 ![](https://ibb.co/hMk8ttP)
-
+![](https://ibb.co/hMk8ttP)
 
 * Uncheck the Memory load *.GHA assemblies using COFF byte arrays checkbox.
 
