@@ -1,4 +1,4 @@
-1. update version number 
+1. update version number in AssemblyInfo.cs 
 ![image](https://user-images.githubusercontent.com/48355355/155504173-86856caf-51c3-41ab-972d-9c894e852fa2.png)
 
 2. build solution to create new .yak file
