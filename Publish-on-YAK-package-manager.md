@@ -4,7 +4,7 @@
 2. build solution to create new .yak file
 3. login with Rhino account via cmd line
 
-`> "C:\Program Files\Rhino 7\System\Yak.exe" login`
+`"C:\Program Files\Rhino 7\System\Yak.exe" login`
 
 4. copy "Click_here_to_Publish.cmd" to selected folder (e.g. KarambaIDEA_dist)
 5. copy "karambaidea-X.X.X.X-rh7_0-any.yak" from bin folder to selected folder (e.g. KarambaIDEA_dist)
