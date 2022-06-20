@@ -6,8 +6,10 @@ What I did so far is put a link to the installation directory to 'C:\ProgramData
 
 
 Error message:
+
 ![image](https://user-images.githubusercontent.com/48355355/174578792-03670b53-8db0-4438-a7f9-b7a28c15b66d.png)
 
 Folder where the assembly can be referenced:
 C:\Users\USERNAME\AppData\Roaming\McNeel\Rhinoceros\packages\7.0\Karamba3D\2.2.0.12
-![image](https://user-images.githubusercontent.com/48355355/174580054-59836cc0-50e6-447f-9445-94f5e3600b66.png)
+![image](https://user-images.githubusercontent.com/48355355/174580375-45ce450e-aef5-478a-8ccd-f2a98b9612af.png)
+
