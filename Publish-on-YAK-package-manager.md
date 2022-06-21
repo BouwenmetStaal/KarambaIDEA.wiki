@@ -13,3 +13,7 @@
 
 7. new version is now uploaded
 ![image](https://user-images.githubusercontent.com/48355355/155503843-dacd30b1-4d15-415e-b550-e762faf12677.png)
+
+The installed plugin can installed on the following path:
+C:\Users\r.ajouz\AppData\Roaming\McNeel\Rhinoceros\packages\7.0\KarambaIDEA\3.0.0.0
+C:\Users\USERNAME\AppData\Roaming\McNeel\Rhinoceros\packages\7.0\KarambaIDEA\3.0.0.0
